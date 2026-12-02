@@ -7,7 +7,7 @@ Use the [add-lib](https://clojure.github.io/clojure/branch-master/clojure.repl-a
 **Important** make sure you have at least Clojure CLI version 1.12.0.1479 installed (can be checked with `clj -version`)
 
 ```sh
-clj -Ttools install nubank/lein-add-libs '{:git/url "git@github.com:nubank/lein-add-libs.git" :git/sha "ad9b22cbea29fb76fa3d60e639320052e1423be4"}' :as lein-add-libs
+clj -Ttools install nubank/lein-add-libs '{:git/url "git@github.com:nubank/lein-add-libs.git" :git/sha "111edcbb31427a228ef1b9df3bf670a737933fe1"}' :as lein-add-libs
 ```
 
 # Invoking the tool from a REPL
