@@ -1,7 +1,9 @@
 {:paths ["src"]
 
- :deps {org.clojure/clojure {:mvn/version "1.12.0"}
-        leiningen-core/leiningen-core {:mvn/version "2.9.1"}}
+ :deps {org.clojure/clojure {:mvn/version "1.12.7"}
+        leiningen-core/leiningen-core {:mvn/version "2.13.1"}
+        ;; Override transitive vulnerable version that leiningen-core uses
+        commons-io/commons-io {:mvn/version "2.22.0"}}
 
  :tools/usage {:ns-default lein-add-libs.core}
 
